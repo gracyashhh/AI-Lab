@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editors
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine learning
+models/
+datasets/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
+*.task
+*.ckpt
+*.safetensors
+*.pkl
+
+# Video and recordings
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+
+# Local experiments
+*.log
+wandb/
+runs/
+checkpoints/
+
+# Personal notes
+notes/
+
+# Frontend
+node_modules/
+dist/
